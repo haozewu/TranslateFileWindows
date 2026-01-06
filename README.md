@@ -1,5 +1,7 @@
 # Translate File Windows (TFW)
 
+[中文说明](README_zh.md)
+
 A lightweight Windows desktop tool for translating Word (`.docx`) documents between Chinese, English, French, and Spanish. The application supports optional automatic source-language detection and generates the translated file in the same directory with a language-tag suffix.
 
 ## Background
@@ -27,7 +29,6 @@ To use the application, download the **prebuilt Windows executable** from the **
 
 1. Go to the **Release** section of this repository.
 2. Download the latest release asset: `TranslateFileWindows.exe`.
-3. (Optional) Verify the checksum if provided.
 4. Double-click the executable to launch the application.
 
 You do **not** need to clone the repository or build the project locally.
